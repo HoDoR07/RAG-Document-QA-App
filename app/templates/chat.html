@@ -1,0 +1,133 @@
+
+{% extends "base.html" %}
+
+{% block title %}Chat | RAG AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', path='css/chat.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="chat-page">
+
+    <!-- Sidebar -->
+    <aside class="chat-sidebar">
+
+        <div class="sidebar-heading">
+            <h2>RAG<span>AI</span></h2>
+            <p>Document Workspace</p>
+        </div>
+
+        <button class="new-chat-button" id="new-chat-button">
+            + New Conversation
+        </button>
+
+        <div class="sidebar-section">
+            <p class="sidebar-label">YOUR DOCUMENTS</p>
+            <div id="document-list" class="document-list">
+                <p class="sidebar-empty">Loading documents...</p>
+            </div>
+        </div>
+
+        <div class="sidebar-section">
+            <p class="sidebar-label">RECENT CHATS</p>
+            <div id="conversation-list" class="conversation-list">
+                <p class="sidebar-empty">No conversations yet.</p>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Chat Area -->
+    <main class="chat-main">
+
+        <header class="chat-header">
+
+            <div>
+                <p class="chat-header-label">DOCUMENT ASSISTANT</p>
+                <h1>Ask your document</h1>
+            </div>
+
+            <div class="connection-status">
+                <span class="status-dot"></span>
+                AI Assistant
+            </div>
+
+        </header>
+
+
+        <!-- Selected Document -->
+        <div class="selected-document" id="selected-document">
+
+            <div class="document-icon">PDF</div>
+
+            <div class="selected-document-info">
+                <p class="document-title">No document selected</p>
+                <span>Choose a document to begin</span>
+            </div>
+
+        </div>
+
+
+        <!-- Messages -->
+        <div class="chat-messages" id="chat-messages">
+
+            <div class="welcome-message">
+
+                <div class="welcome-icon">✦</div>
+
+                <h2>Your document, understood.</h2>
+
+                <p>
+                    Select an uploaded PDF and start asking questions.
+                    I'll find relevant information and generate answers
+                    using your document.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Question Input -->
+        <div class="chat-input-container">
+
+            <form id="chat-form" class="chat-form">
+
+                <textarea
+                    id="question-input"
+                    placeholder="Ask something about your document..."
+                    rows="1"
+                    maxlength="2000"
+                    required
+                ></textarea>
+
+                <button
+                    type="submit"
+                    id="send-button"
+                    disabled
+                >
+                    Send
+                </button>
+
+            </form>
+
+            <p class="input-disclaimer">
+                AI responses are generated from your uploaded document.
+                Always verify important information.
+            </p>
+
+        </div>
+
+    </main>
+
+</section>
+
+{% endblock %}
+
+
+{% block extra_js %}
+<script src="{{ url_for('static', path='js/chat.js') }}"></script>
+{% endblock %}

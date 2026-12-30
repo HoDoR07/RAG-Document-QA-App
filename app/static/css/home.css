@@ -1,0 +1,573 @@
+
+/* =====================================
+   1. HERO SECTION
+===================================== */
+
+.hero-section {
+    min-height: 680px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 100px 20px 120px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    width: 600px;
+    height: 400px;
+    background: #2563EB;
+    filter: blur(180px);
+    opacity: 0.13;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+
+/* =====================================
+   2. HERO BADGE
+===================================== */
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 17px;
+    border: 1px solid rgba(59, 130, 246, 0.3);
+    background: rgba(59, 130, 246, 0.08);
+    color: #93C5FD;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 30px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    background: #3B82F6;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #3B82F6;
+}
+
+
+/* =====================================
+   3. HERO TITLE
+===================================== */
+
+.hero-title {
+    font-family: var(--font-heading);
+    font-size: clamp(48px, 7vw, 86px);
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: -4px;
+}
+
+.hero-title span {
+    background: linear-gradient(
+        90deg,
+        #60A5FA,
+        #3B82F6,
+        #2563EB
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =====================================
+   4. HERO DESCRIPTION
+===================================== */
+
+.hero-description {
+    max-width: 600px;
+    margin-top: 25px;
+    color: var(--text-secondary);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   5. HERO ACTIONS
+===================================== */
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.hero-actions .btn-primary,
+.hero-actions .btn-secondary {
+    min-width: 165px;
+}
+
+.hero-note {
+    margin-top: 35px;
+    color: var(--text-muted);
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+.hero-note span {
+    color: var(--blue-light);
+    margin-right: 6px;
+}
+
+
+/* =====================================
+   6. SECTION COMMON STYLES
+===================================== */
+
+.upload-section,
+.features-section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--blue-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.section-label span {
+    width: 20px;
+    height: 2px;
+    background: var(--primary-blue);
+}
+
+.section-heading {
+    color: white;
+}
+
+.upload-description,
+.features-description {
+    margin-top: 15px;
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* =====================================
+   7. UPLOAD CARD
+===================================== */
+
+.upload-card {
+    max-width: 680px;
+    margin: 45px auto 0;
+    padding: 55px 30px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(16, 16, 16, 0.95),
+        rgba(8, 8, 8, 0.95)
+    );
+
+    border: 1px dashed rgba(59, 130, 246, 0.45);
+    border-radius: 18px;
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.35),
+        0 0 40px rgba(37, 99, 235, 0.05);
+
+    transition: var(--transition);
+}
+
+.upload-card:hover {
+    border-color: var(--blue-light);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.4),
+        0 0 45px rgba(59, 130, 246, 0.1);
+}
+
+.upload-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 0 auto 25px;
+    border-radius: 16px;
+
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.25);
+
+    color: var(--blue-light);
+    font-size: 32px;
+}
+
+.upload-card h3 {
+    font-family: var(--font-heading);
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.upload-card > p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.upload-card form {
+    margin-top: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+/* =====================================
+   8. UPLOAD BUTTONS
+===================================== */
+
+.btn-choose-pdf,
+.btn-upload-document {
+    width: 220px;
+    min-height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border-radius: 10px;
+
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+/* CHOOSE PDF BUTTON */
+
+.btn-choose-pdf {
+    color: #93C5FD;
+
+    background: rgba(59, 130, 246, 0.08);
+
+    border: 1px solid rgba(59, 130, 246, 0.5);
+}
+
+.btn-choose-pdf:hover {
+    background: rgba(59, 130, 246, 0.16);
+
+    border-color: var(--blue-light);
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 20px rgba(59, 130, 246, 0.12);
+}
+
+
+/* UPLOAD DOCUMENT BUTTON */
+
+.btn-upload-document {
+    color: #FFFFFF;
+
+    background: linear-gradient(
+        135deg,
+        #2563EB,
+        #3B82F6
+    );
+
+    border: 1px solid #3B82F6;
+
+    box-shadow:
+        0 5px 18px rgba(37, 99, 235, 0.2);
+}
+
+.btn-upload-document:hover:not(:disabled) {
+    background: linear-gradient(
+        135deg,
+        #1D4ED8,
+        #2563EB
+    );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 25px rgba(59, 130, 246, 0.3);
+}
+
+
+/* BUTTON ICON */
+
+.button-icon {
+    font-size: 19px;
+    line-height: 1;
+}
+
+
+/* DISABLED STATE */
+
+.btn-upload-document:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.btn-choose-pdf:focus-visible,
+.btn-upload-document:focus-visible {
+    outline: 2px solid var(--blue-light);
+    outline-offset: 4px;
+}
+
+
+/* =====================================
+   9. FILE NAME & UPLOAD STATUS
+===================================== */
+
+.file-name {
+    color: var(--text-muted);
+    font-size: 12px;
+}
+
+.upload-status {
+    margin-top: 15px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.upload-status.success {
+    color: #4ADE80;
+}
+
+.upload-status.error {
+    color: #F87171;
+}
+
+
+/* DRAG AND DROP EFFECT */
+
+.upload-card.drag-active {
+    border-color: #60A5FA;
+
+    background: rgba(59, 130, 246, 0.08);
+
+    transform: scale(1.01);
+
+    box-shadow:
+        0 0 35px rgba(59, 130, 246, 0.15);
+}
+
+
+/* =====================================
+   10. FEATURES SECTION
+===================================== */
+
+.features-section {
+    background: rgba(11, 11, 11, 0.55);
+
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.features-grid {
+    max-width: 1100px;
+    margin: 55px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+    text-align: left;
+}
+
+.feature-card {
+    padding: 32px 27px;
+
+    background: rgba(16, 16, 16, 0.85);
+
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+
+    transition: var(--transition);
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+
+    border-color: rgba(59, 130, 246, 0.55);
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    background: rgba(59, 130, 246, 0.12);
+
+    color: var(--blue-light);
+    font-size: 25px;
+
+    margin-bottom: 25px;
+}
+
+.feature-card h3 {
+    font-family: var(--font-heading);
+    font-size: 19px;
+    margin-bottom: 13px;
+}
+
+.feature-card p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* =====================================
+   11. FINAL CTA SECTION
+===================================== */
+
+.cta-section {
+    padding: 110px 20px;
+    text-align: center;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.cta-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.cta-section h2 {
+    font-family: var(--font-heading);
+
+    font-size: clamp(38px, 5vw, 58px);
+
+    line-height: 1.2;
+    letter-spacing: -2px;
+
+    margin-bottom: 20px;
+}
+
+.cta-section h2 span {
+    color: var(--blue-light);
+}
+
+.cta-section p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   12. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 768px) {
+
+    .hero-section {
+        min-height: 580px;
+        padding: 90px 20px;
+    }
+
+    .hero-title {
+        letter-spacing: -2px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .upload-section,
+    .features-section {
+        padding: 70px 5%;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+    }
+
+    .upload-card {
+        padding: 40px 20px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .hero-section {
+        min-height: 550px;
+    }
+
+    .hero-title {
+        font-size: 46px;
+        letter-spacing: -2px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-actions a {
+        width: 100%;
+        max-width: 250px;
+    }
+
+    .hero-note {
+        font-size: 10px;
+    }
+
+    .section-heading {
+        font-size: 31px;
+    }
+
+    .cta-section {
+        padding: 80px 20px;
+    }
+
+    .btn-choose-pdf,
+    .btn-upload-document {
+        width: 100%;
+        max-width: 220px;
+    }
+}

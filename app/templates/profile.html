@@ -1,0 +1,82 @@
+
+{% extends "base.html" %}
+
+{% block title %}My Profile | RAG AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', path='css/profile.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<section class="profile-page">
+
+    <div class="profile-header">
+        <div>
+            <p class="profile-eyebrow">ACCOUNT OVERVIEW</p>
+            <h1>My Profile</h1>
+            <p class="profile-subtitle">
+                Manage your account and explore your document activity.
+            </p>
+        </div>
+    </div>
+
+    <!-- User Information -->
+    <div class="profile-card">
+
+        <div class="profile-avatar" id="profile-avatar">
+            U
+        </div>
+
+        <div class="profile-user-info">
+            <h2 id="profile-name">Loading...</h2>
+            <p id="profile-email">Loading email...</p>
+            <span class="profile-status">Active Account</span>
+        </div>
+
+    </div>
+
+    <!-- Statistics -->
+    <div class="profile-stats">
+
+        <div class="stat-card">
+            <span class="stat-label">Uploaded Documents</span>
+            <h2 id="total-documents">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span class="stat-label">Conversations</span>
+            <h2 id="total-conversations">0</h2>
+        </div>
+
+    </div>
+
+    <!-- Documents -->
+    <div class="profile-documents">
+
+        <div class="section-heading">
+            <div>
+                <h2>My Documents</h2>
+                <p>Your uploaded PDF documents</p>
+            </div>
+
+            <a href="/" class="btn btn-primary">
+                Upload PDF
+            </a>
+        </div>
+
+        <div id="profile-document-list" class="document-list">
+            <p class="profile-loading">Loading documents...</p>
+        </div>
+
+    </div>
+
+    <div id="profile-error" class="profile-error" hidden></div>
+
+</section>
+
+{% endblock %}
+
+{% block extra_js %}
+<script src="{{ url_for('static', path='js/profile.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,177 @@
+{% extends "base.html" %}
+
+{% block title %}About | RAG AI{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', path='css/about.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- About Hero Section -->
+<section class="about-hero">
+    <div class="section-label">ABOUT RAG AI</div>
+
+    <h1>
+        Making Your Documents
+        <span>Intelligent.</span>
+    </h1>
+
+    <p>
+        RAG AI helps you understand your PDF documents through
+        intelligent search and AI-powered question answering.
+        Upload your document, ask questions, and get answers
+        based on its actual content.
+    </p>
+</section>
+
+
+<!-- What is RAG Section -->
+<section class="about-intro">
+    <div class="about-content">
+        <div class="section-label">WHAT IS RAG?</div>
+
+        <h2>
+            Understanding Retrieval
+            <span>Augmented Generation</span>
+        </h2>
+
+        <p>
+            Retrieval Augmented Generation (RAG) is an AI technique
+            that retrieves relevant information from your documents
+            before generating an answer using a language model.
+        </p>
+
+        <p>
+            Instead of relying only on its trained knowledge,
+            the AI uses information retrieved from your uploaded
+            PDF to provide more relevant and document-based answers.
+        </p>
+    </div>
+
+    <div class="about-highlight">
+        <div class="highlight-icon">✦</div>
+        <h3>Ask. Retrieve. Understand.</h3>
+        <p>
+            Turn lengthy documents into interactive conversations.
+        </p>
+    </div>
+</section>
+
+
+<!-- How It Works Section -->
+<section class="workflow-section">
+    <div class="section-heading">
+        <div class="section-label">HOW IT WORKS</div>
+        <h2>From PDF to <span>Intelligent Answers</span></h2>
+        <p>
+            A simple workflow powered by Retrieval Augmented Generation.
+        </p>
+    </div>
+
+    <div class="workflow-grid">
+
+        <div class="workflow-card">
+            <div class="workflow-number">01</div>
+            <h3>Upload Document</h3>
+            <p>
+                Upload your PDF document securely to the application.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <div class="workflow-number">02</div>
+            <h3>Text Processing</h3>
+            <p>
+                Extract text from the PDF and divide it into smaller chunks.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <div class="workflow-number">03</div>
+            <h3>Create Embeddings</h3>
+            <p>
+                Convert document chunks into numerical vector representations.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <div class="workflow-number">04</div>
+            <h3>Retrieve Context</h3>
+            <p>
+                Find the most relevant document chunks for your question.
+            </p>
+        </div>
+
+        <div class="workflow-card">
+            <div class="workflow-number">05</div>
+            <h3>Generate Answer</h3>
+            <p>
+                Gemini uses the retrieved context to generate an answer.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- Technology Section -->
+<section class="technology-section">
+    <div class="section-heading">
+        <div class="section-label">TECHNOLOGY STACK</div>
+        <h2>Built With <span>Modern Technologies</span></h2>
+        <p>
+            Technologies working together to power intelligent document conversations.
+        </p>
+    </div>
+
+    <div class="technology-grid">
+        <div class="technology-card">
+            <h3>FastAPI</h3>
+            <p>Backend API development</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>LangChain</h3>
+            <p>RAG pipeline orchestration</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>FAISS</h3>
+            <p>Vector similarity search</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>HuggingFace</h3>
+            <p>Text embedding generation</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>Google Gemini</h3>
+            <p>AI answer generation</p>
+        </div>
+
+        <div class="technology-card">
+            <h3>PostgreSQL</h3>
+            <p>Application data storage</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- Final CTA -->
+<section class="about-cta">
+    <div class="section-label">GET STARTED</div>
+
+    <h2>Ready to Explore Your Documents?</h2>
+
+    <p>
+        Upload a PDF and start asking meaningful questions.
+    </p>
+
+    <a href="/" class="btn btn-primary">
+        Start Exploring
+    </a>
+</section>
+
+{% endblock %}

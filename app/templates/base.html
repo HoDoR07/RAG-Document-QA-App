@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}RAG AI | Intelligent Document Assistant{% endblock %}</title>
+
+    <meta name="description" content="Upload PDF documents and get intelligent AI-powered answers using Retrieval Augmented Generation.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Base CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', path='css/base.css') }}">
+
+    {% block extra_css %}{% endblock %}
+    <link rel="apple-touch-icon" sizes="180x180" href="../static/images/icon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../static/images/icon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../static/images/icon/favicon-16x16.png">
+    <link rel="manifest" href="../static/images/icon/site.webmanifest">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- Logo -->
+            <a href="/" class="nav-logo">
+                RAG<span>AI</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links">
+
+                <a href="/" class="nav-link">Home</a>
+
+                <a href="/about" class="nav-link">About</a>
+
+                <a href="/chat" class="nav-link">Chat</a>
+
+                <a href="/docs" class="nav-link">API Docs</a>
+
+            </nav>
+
+            <!-- Authentication Links -->
+            <div class="nav-actions" id="nav-auth">
+
+                <a href="/login" class="nav-link login-link" id="login-link">
+                    Login
+                </a>
+
+                <a href="/register" class="btn btn-primary nav-register" id="register-link">
+                    Create Account
+                </a>
+
+                <a href="/profile" class="nav-link" id="profile-link" hidden>
+                    Profile
+                </a>
+
+                <button type="button" class="btn btn-primary" id="logout-button" hidden>
+                    Logout
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-content">
+
+        {% block content %}{% endblock %}
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <a href="/" class="nav-logo">
+                    RAG<span>AI</span>
+                </a>
+
+                <p>
+                    Your documents. Your questions.
+                    Intelligent answers powered by AI.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="/">Home</a>
+
+                <a href="/about">About</a>
+
+                <a href="https://github.com/HoDoR07" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="/login">Login</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 RAG AI. All rights reserved.
+            </p>
+
+            <p>
+                Powered by Retrieval Augmented Generation
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Common JavaScript -->
+    <script src="{{ url_for('static', path='js/main.js') }}"></script>
+
+    {% block extra_js %}{% endblock %}
+
+</body>
+
+</html>

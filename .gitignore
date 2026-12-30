@@ -1,0 +1,14 @@
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+.vscode/
+.idea/
+*.log
+.DS_Store
+uploads/
+faiss_index/
+vectorstore/

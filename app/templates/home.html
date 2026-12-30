@@ -1,0 +1,229 @@
+
+{% extends "base.html" %}
+
+{% block title %}
+RAG AI | Chat With Your Documents
+{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', path='css/home.css') }}">
+{% endblock %}
+
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+
+    <div class="hero-badge">
+        <span class="status-dot"></span>
+        Intelligent Document Assistant
+    </div>
+
+    <h1 class="hero-title">
+        Your Documents.<br>
+        Your Questions.<br>
+        <span>Instant Answers.</span>
+    </h1>
+
+    <p class="hero-description">
+        Stop searching through hundreds of pages.
+        Upload your PDF and let AI find the answers
+        you are looking for.
+    </p>
+
+    <div class="hero-actions">
+
+        <a href="#upload" class="btn-primary">
+            Start Exploring <span>↗</span>
+        </a>
+
+        <a href="/about" class="btn-secondary">
+            Discover More
+        </a>
+
+    </div>
+
+    <div class="hero-note">
+        <span>✦</span>
+        Powered by Retrieval Augmented Generation
+    </div>
+
+</section>
+
+
+<!-- UPLOAD SECTION -->
+<section class="upload-section" id="upload">
+
+    <div class="section-label">
+        <span></span>
+        GET STARTED
+    </div>
+
+    <h2 class="section-heading">
+        Bring Your Documents to Life.
+    </h2>
+
+    <p class="upload-description">
+        Upload your PDF and start a conversation
+        with your document.
+    </p>
+
+    <div class="upload-card">
+
+        <div class="upload-icon">
+            ↑
+        </div>
+
+        <h3>Upload Your PDF</h3>
+
+        <p>
+            Drag and drop your document here
+            or browse your files.
+        </p>
+
+        <form id="upload-form">
+
+            <input
+                type="file"
+                id="pdf-file"
+                name="file"
+                accept=".pdf,application/pdf"
+                hidden
+            >
+
+            <!-- CHOOSE PDF BUTTON -->
+            <label
+                for="pdf-file"
+                class="btn-choose-pdf"
+            >
+                <span class="button-icon">＋</span>
+                Choose PDF
+            </label>
+
+            <p id="file-name" class="file-name">
+                PDF files only · Maximum size 20 MB
+            </p>
+
+            <!-- UPLOAD DOCUMENT BUTTON -->
+            <button
+                type="submit"
+                class="btn-upload-document"
+                id="upload-button"
+                disabled
+            >
+                <span class="button-icon">↑</span>
+                Upload Document
+            </button>
+
+        </form>
+
+        <div
+            id="upload-status"
+            class="upload-status"
+            aria-live="polite"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="features-section">
+
+    <div class="section-label">
+        <span></span>
+        WHY RAG AI
+    </div>
+
+    <h2 class="section-heading">
+        More Than Just a PDF Reader.
+    </h2>
+
+    <p class="features-description">
+        Turn static documents into an intelligent
+        knowledge experience.
+    </p>
+
+    <div class="features-grid">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">⌕</div>
+
+            <h3>Smart Retrieval</h3>
+
+            <p>
+                Find relevant information from your
+                uploaded document using semantic search.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">✦</div>
+
+            <h3>AI-Powered Answers</h3>
+
+            <p>
+                Get clear, natural-language answers
+                generated using your document context.
+            </p>
+
+        </div>
+
+        <div class="feature-card">
+
+            <div class="feature-icon">▤</div>
+
+            <h3>Document-Based Q&A</h3>
+
+            <p>
+                Ask questions about your PDF instead
+                of manually searching through pages.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+<section class="cta-section">
+
+    <div class="cta-content">
+
+        <div class="section-label">
+            <span></span>
+            READY TO BEGIN?
+        </div>
+
+        <h2>
+            Let Your Documents<br>
+            <span>Answer Back.</span>
+        </h2>
+
+        <p>
+            Your next answer might be hidden
+            inside your next PDF.
+        </p>
+
+        <a href="#upload" class="btn-primary">
+            Upload Your First PDF ↗
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}
+
+
+{% block extra_js %}
+<script src="{{ url_for('static', path='js/home.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,264 @@
+/* ABOUT HERO */
+.about-hero {
+    text-align: center;
+    padding: 110px 20px 80px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.about-hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 25px 0;
+    letter-spacing: -2px;
+}
+
+.about-hero h1 span,
+.about-content h2 span,
+.section-heading h2 span {
+    background: linear-gradient(90deg, #60A5FA, #2563EB);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.about-hero p {
+    max-width: 720px;
+    margin: auto;
+    color: #A1A1AA;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* ABOUT INTRO */
+.about-intro {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 50px;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    line-height: 1.25;
+    margin: 20px 0;
+}
+
+.about-content p {
+    color: #A1A1AA;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-highlight {
+    padding: 40px;
+    border: 1px solid #242424;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        rgba(59, 130, 246, 0.12),
+        rgba(16, 16, 16, 0.95)
+    );
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.highlight-icon {
+    font-size: 35px;
+    color: #60A5FA;
+    margin-bottom: 20px;
+}
+
+.about-highlight h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.about-highlight p {
+    color: #A1A1AA;
+    line-height: 1.7;
+}
+
+
+/* WORKFLOW SECTION */
+.workflow-section,
+.technology-section {
+    padding: 90px 0;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin: 18px 0;
+}
+
+.section-heading p {
+    color: #A1A1AA;
+    line-height: 1.7;
+}
+
+.workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.workflow-card {
+    padding: 30px;
+    background: #101010;
+    border: 1px solid #242424;
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.workflow-card:hover,
+.technology-card:hover {
+    transform: translateY(-7px);
+    border-color: #3B82F6;
+    box-shadow: 0 15px 35px rgba(59, 130, 246, 0.10);
+}
+
+.workflow-number {
+    font-size: 32px;
+    font-weight: 800;
+    color: #3B82F6;
+    margin-bottom: 25px;
+}
+
+.workflow-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.workflow-card p {
+    color: #A1A1AA;
+    line-height: 1.7;
+}
+
+
+/* TECHNOLOGY SECTION */
+.technology-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.technology-card {
+    padding: 28px;
+    background: #101010;
+    border: 1px solid #242424;
+    border-radius: 16px;
+    transition: 0.3s ease;
+}
+
+.technology-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #60A5FA;
+}
+
+.technology-card p {
+    color: #A1A1AA;
+    font-size: 14px;
+}
+
+
+/* FINAL CTA */
+.about-cta {
+    text-align: center;
+    padding: 75px 25px;
+    margin: 50px 0 80px;
+    border: 1px solid #242424;
+    border-radius: 24px;
+    background: radial-gradient(
+        circle at top,
+        rgba(37, 99, 235, 0.18),
+        #101010 70%
+    );
+}
+
+.about-cta h2 {
+    font-size: 36px;
+    margin: 20px 0 12px;
+}
+
+.about-cta p {
+    color: #A1A1AA;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .about-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .workflow-grid,
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .about-hero {
+        padding: 75px 15px 55px;
+    }
+
+    .about-hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .about-content h2,
+    .section-heading h2,
+    .about-cta h2 {
+        font-size: 29px;
+    }
+
+    .workflow-grid,
+    .technology-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-highlight {
+        padding: 28px;
+    }
+}
+
+/* ABOUT PAGE SIDE SPACING */
+.about-hero,
+.about-intro,
+.workflow-section,
+.technology-section,
+.about-cta {
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* Keep content centered */
+.about-intro,
+.workflow-section,
+.technology-section {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Mobile spacing */
+@media (max-width: 600px) {
+    .about-hero,
+    .about-intro,
+    .workflow-section,
+    .technology-section,
+    .about-cta {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
