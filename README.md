@@ -206,9 +206,9 @@ http://127.0.0.1:8000/docs
 
 ## Author
 
-**Your Name**
+## Raushan_kumar
 
-GitHub: [Your GitHub Profile](https://github.com/USERNAME)
+GitHub: [GitHub Profile](https://github.com/HoDoR07)
 
 ---
 
